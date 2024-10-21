@@ -16,5 +16,5 @@ The HPC cluster is equipped with a lot of pre-installed software.
 >[!WARNING]
 >Upon login, there is a possibility that non-default modules are loaded. The most likely reason is a modification of the file `~/.zshrc`, which is 'loaded' upon login. This file gets modified for the compchem lecture.
 
->[IMPORTANT]
+>[!IMPORTANT]
 >Some modules are not available by default, which causes the `module load <module name>` to fail. You have to load another module for them to become available. To find out which module(s) you have to load, use `module spider <module name>`.
