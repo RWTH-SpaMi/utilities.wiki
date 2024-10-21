@@ -10,7 +10,7 @@ There are [different login nodes available](https://help.itc.rwth-aachen.de/serv
 The ...
 `source ~/.zshrc`
 
-## `module` system
+## [`module` system](https://help.itc.rwth-aachen.de/service/rhr4fjjutttf/article/450d33cc19fd4e50b1dd07027e9b55bd/)
 The HPC cluster is equipped with a lot of pre-installed software. 
 
 >[!WARNING]
